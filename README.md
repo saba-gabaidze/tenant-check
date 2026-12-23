@@ -1,1 +1,1 @@
-# tenant-check
+This script sends a PATCH to change a product's price, then checks with a second GET whether the change was really saved.

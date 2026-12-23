@@ -1,1 +1,1 @@
-# tenant-check
+Set the environment variables REVIEW_USER and REVIEW_PASS, then run python check.py in the terminal.
